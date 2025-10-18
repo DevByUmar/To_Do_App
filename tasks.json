@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "id": "a03e06cb-c822-4e18-b147-8056018e6626",
+      "title": "sdf",
+      "description": "",
+      "priority": "low",
+      "category": "Other",
+      "due_date": "2025-10-18",
+      "completed": false,
+      "created_date": "2025-10-18T15:10:52.893295",
+      "completed_date": null
+    }
+  ],
+  "categories": [
+    "Work",
+    "Personal",
+    "Shopping",
+    "Health",
+    "Other"
+  ],
+  "settings": {
+    "last_sort": "date_created_desc",
+    "theme": "light"
+  }
+}
